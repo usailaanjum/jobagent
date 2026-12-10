@@ -1,7 +1,19 @@
+# pyproject.toml: the project's settings file.
+# uv reads it to know which Python version and which packages this project needs,
+# and installs them for you the first time you run "uv run".
+# You rarely edit it by hand: "uv add <package>" adds a package here for you,
+# and uv.lock records the exact version of every package that got installed.
+
 [project]
 name = "jobagent"
 version = "0.1.0"
+# Needs Python 3.12 or newer. uv downloads a suitable Python if you don't have one.
 requires-python = ">=3.12"
+# The packages this project uses:
+#   anthropic:     Anthropic's official package for calling Claude
+#   pydantic:      describes the shape of Claude's answers and checks them
+#   python-dotenv: loads your API key from the .env file
+# ">=" means "this version or newer".
 dependencies = [
     "anthropic>=2.19.0",
     "pydantic>=2.14.4",
