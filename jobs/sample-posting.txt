@@ -1,0 +1,36 @@
+SAMPLE POSTING: a fictional company, for trying out the analyzer.
+
+Junior Data Analyst
+Maple Route Logistics · Waterloo, ON (Hybrid, 3 days in office)
+
+About us
+Maple Route Logistics helps 400+ Canadian retailers get products to customers faster. Our analytics team is small (4 people) but our data is growing fast, and we need someone who can turn messy shipment data into decisions.
+
+What you'll do
+- Build and maintain Tableau dashboards that track delivery times, costs and carrier performance
+- Write SQL queries to pull and clean data from our PostgreSQL warehouse
+- Partner with operations managers to understand their questions and translate them into analyses
+- Automate recurring reports with Python (pandas)
+- Present findings to non-technical stakeholders and recommend next steps
+- Help design and evaluate A/B tests for routing changes
+
+What you bring
+- Bachelor's degree in a quantitative field (statistics, math, engineering, economics, computer science) or equivalent experience
+- 1+ years of experience working with data (co-op terms and internships count)
+- Strong SQL skills: joins, window functions, CTEs
+- Experience with a BI tool (Tableau preferred; Power BI or Looker also fine)
+- Working knowledge of Python for data analysis
+- Clear written and verbal communication; you can explain a chart to someone who has never seen one
+
+Nice to have
+- Experience with A/B testing or basic statistical inference
+- Familiarity with dbt or Airflow
+- Exposure to logistics, supply chain or e-commerce data
+- Experience with AWS (Redshift, S3)
+
+Why join us
+- Real ownership: your dashboards will be used by 100+ people from week one
+- Mentorship from senior analysts and a $1,500 annual learning budget
+- Flexible hours and a hybrid schedule
+
+We're moving fast and priorities shift, so we value people who are comfortable with ambiguity and can manage their own time.

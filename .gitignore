@@ -1,0 +1,13 @@
+# Python and uv
+.venv/
+__pycache__/
+
+# Hidden folder-settings files macOS creates
+.DS_Store
+
+# Your API key: never share or commit this
+.env
+
+# Your personal data: keep it out of any public repo
+profile/
+reports/
